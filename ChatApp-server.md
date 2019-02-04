@@ -1,3 +1,0 @@
-## A ChatApp server:
-* A  momentjs date- manipulation 
-[dateHelper](https://github.com/ivanproskuryakov/messenger/blob/master/app/helper/time.js)
